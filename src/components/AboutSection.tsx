@@ -111,7 +111,7 @@ const AboutSection = () => {
             {/* Resume Button with Arrow Animation */}
             <motion.a
               variants={itemVariants}
-              href="https://drive.google.com/uc?export=download&id=1WONKwjjBPWLNrjcwcQRbyYJ4ejqIRFUE"
+              href="https://drive.google.com/file/d/1QRgDAi9kFfYCAzb-bCmAb5fFhS3InQxy/view?usp=sharing"
               className="inline-flex items-center gap-2 text-foreground font-medium group animated-underline"
               whileHover={{ x: isRTL ? -4 : 4 }}
             >
